@@ -1,20 +1,20 @@
 {
-  "name": "mmdb_writer",
-  "package": "mmdb_writer",
-  "version": "1.0.0",
-  "title": "مكتبة mmdb_writer — مكتبة mmdb_writer للغة APL للغة APL",
-  "description": "مكتبة mmdb_writer للغة APL. كلمات عربية للغة APL تلف حزمة mmdb_writer.",
-  "entry": "mmdb_writer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mmdb_writer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mmdb_writer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mmdb_writer"
+ "name": "mmdb_writer",
+ "package": "mmdb_writer",
+ "version": "1.0.0",
+ "title": "مكتبة mmdb_writer للغة APL",
+ "description": "مكتبة mmdb_writer للغة APL. كلمات عربية للغة APL تلف حزمة mmdb_writer.",
+ "entry": "mmdb_writer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mmdb_writer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mmdb_writer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mmdb_writer"
 }
