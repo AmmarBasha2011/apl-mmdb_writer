@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة mmdb_writer للغة APL
 
 مكتبة mmdb_writer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mmdb_writer`.
